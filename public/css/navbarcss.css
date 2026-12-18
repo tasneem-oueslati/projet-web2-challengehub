@@ -1,0 +1,73 @@
+
+body{
+    margin:0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+.navbar-challengehub{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 60px;
+    
+    background: linear-gradient(90deg,#6c8bff,#9aa8ff);
+
+    position:fixed;
+    top:0;
+    left:0;
+    width:95%;
+
+    z-index:1000;
+
+    box-shadow:0 4px 15px rgba(0,0,0,0.15);
+}
+
+
+.nav-left{
+    display:flex;
+    align-items:center;
+}
+
+
+.logo img{
+    height:85px;
+    width:120px;
+    margin-right:20px;
+    background:transparent;
+}
+
+
+.navbar-challengehub a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.navbar-challengehub a:hover{
+    color:#ffd37a;
+}
+
+
+.nav-right{
+    display:flex;
+    align-items:center;
+}
+
+
+.nav-right a{
+    padding:8px 16px;
+    border-radius:10px;
+}
+
+
+.signup{
+    background: linear-gradient(90deg,#ff9a4d,#ff4fa3);
+}
+
+
+.logout{
+    background:#ff5757;
+}

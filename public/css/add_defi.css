@@ -1,0 +1,88 @@
+
+body{
+    margin:0;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background: linear-gradient(135deg,#4facfe,#6ea8fe,#8f94fb,#ff9a44);
+}
+
+
+.card{
+    background:white;
+    padding:40px;
+    width:450px;
+    border-radius:18px;
+    box-shadow:0 15px 35px rgba(0,0,0,0.2);
+}
+
+
+.card h2{
+    text-align:center;
+    margin-bottom:25px;
+    color:#3a3a3a;
+}
+
+
+.input-group{
+    margin-bottom:18px;
+}
+
+.input-group label{
+    font-weight:600;
+    font-size:14px;
+}
+
+.input-group input,
+.input-group textarea,
+.input-group select{
+    width:100%;
+    padding:11px;
+    margin-top:6px;
+    border-radius:8px;
+    border:1px solid #ccc;
+    transition:0.3s;
+    font-size:14px;
+}
+
+
+.input-group input:focus,
+.input-group textarea:focus,
+.input-group select:focus{
+    border-color:#4facfe;
+    outline:none;
+    box-shadow:0 0 6px rgba(79,172,254,0.5);
+}
+
+
+textarea{
+    min-height:90px;
+    resize:vertical;
+}
+
+
+button{
+    width:100%;
+    padding:13px;
+    border:none;
+    border-radius:10px;
+    font-size:16px;
+    font-weight:bold;
+    color:white;
+    cursor:pointer;
+
+    background: linear-gradient(90deg,#4facfe,#8f94fb,#ff9a44);
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+    box-shadow:0 8px 20px rgba(0,0,0,0.25);
+}
+
+#otherCategoryDiv{
+    margin-top:10px;
+}

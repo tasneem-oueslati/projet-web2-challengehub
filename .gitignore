@@ -1,0 +1,6 @@
+# images envoyées par les utilisateurs (on garde seulement l'avatar par défaut)
+public/images/*
+!public/images/.gitkeep
+!public/images/avatar.png
+.idea/
+.vscode/
